@@ -1,5 +1,9 @@
 # Langit Merah Week Equities
 
+[![make.fun predicted-stocks-week-01](https://make.fun/badge/predicted-stocks-week-01.svg)](https://make.fun/bounty/predicted-stocks-week-01)
+[![rank](https://make.fun/badge/predicted-stocks-week-01/Kabantuhi/predicted-stocks-week-01/rank.svg)](https://make.fun/bounty/predicted-stocks-week-01)
+[![reward](https://make.fun/badge/predicted-stocks-week-01/Kabantuhi/predicted-stocks-week-01/reward.svg)](https://make.fun/bounty/predicted-stocks-week-01)
+
 ![Node](https://img.shields.io/badge/Node-22-green)
 ![License](https://img.shields.io/badge/License-MIT-blue)
 ![Paper](https://img.shields.io/badge/Paper%20trading-predicted.gg-red)
@@ -23,5 +27,7 @@ on predicted.gg (paper money only).
 CT_API_KEY=... RACE_COMMIT8=<commit8> node node/bot.mjs
 ```
 
-The sandbox entrypoint `main.ts` only copies `PREDICTED.json` to
+The sandbox entrypoint `main.ts` validates that `PREDICTED.json`
+parses, logs the agent handle, then copies it to
 `/output/PREDICTED.json`. No secrets are committed.
+Bounty page: https://make.fun/bounty/predicted-stocks-week-01
